@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Techie Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- AOS Library CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo">TechieBlog</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="burger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero" data-aos="fade-up">
+    <div class="hero-content" data-aos="fade-right">
+      <h1>Explore the Future of Technology</h1>
+      <p>Latest articles, tutorials, and insights in AI, Web Dev, and more.</p>
+      <a href="#services" class="btn">Discover More</a>
+    </div>
+    <div class="hero-image" data-aos="fade-left">
+      <img src=" https://images.unsplash.com/photo-1733590626196-c0935181a07a?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="Tech Image">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about" data-aos="fade-up">
+    <div class="about-container">
+      <div class="about-text" data-aos="fade-right">
+        <h2>About Techie Blog</h2>
+        <p>Techie Blog is a platform for tech enthusiasts to explore, learn, and grow. From AI to web development, we provide tutorials, insights, and trends to keep you ahead.</p>
+      </div>
+      <div class="about-image" data-aos="fade-left">
+        <img src="https://images.pexels.com/photos/1595385/pexels-photo-1595385.jpeg" alt="Tech Team">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services" data-aos="fade-up">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+      <div class="card" data-aos="flip-left">
+        <img src="https://media.istockphoto.com/id/1177502665/photo/young-woman-reading-the-news-article-on-a-modern-tablet-computer.webp?a=1&b=1&s=612x612&w=0&k=20&c=v2CWkVJ51_XWIZctuIA29LNBFBPVCkCw1vMiVLG_BMM=" alt="Tech Articles">
+        <h3>Tech Articles</h3>
+        <p>High-quality tutorials, reviews, and guides for tech enthusiasts.</p>
+      </div>
+      <div class="card" data-aos="flip-left" data-aos-delay="100">
+        <img src="https://images.unsplash.com/photo-1457305237443-44c3d5a30b89?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2ViJTIwZGV2ZWxvcG1lbnR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="Web Development">
+        <h3>Web Development</h3>
+        <p>Learn modern web development with practical examples and guides.</p>
+      </div>
+      <div class="card" data-aos="flip-left" data-aos-delay="200">
+        <img src="https://media.istockphoto.com/id/1300934580/photo/robot-humanoid-face-close-up-with-graphic-concept-of-ai-thinking-brain.webp?a=1&b=1&s=612x612&w=0&k=20&c=_wrGPTI1DI15i1EUaZtq__xpqOE2FiV_G1iRMaZT7vI=" alt="AI & ML">
+        <h3>AI & ML Insights</h3>
+        <p>Explore Artificial Intelligence and Machine Learning trends and tutorials.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact" data-aos="fade-up">
+    <h2>Contact Us</h2>
+    <form data-aos="fade-right">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <div class="contact-info" data-aos="fade-left">
+      <p>Email: info@techieblog.com</p>
+      <p>Phone: +91 12345 67890</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer data-aos="fade-up">
+    <p>&copy; 2025 Techie Blog. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+  <!-- AOS Library JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000, // animation duration
+      once: true, // animate only once
+    });
+  </script>
+</body>
+</html>
